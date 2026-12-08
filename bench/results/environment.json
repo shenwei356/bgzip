@@ -1,0 +1,96 @@
+{
+  "cpu": "AMD Ryzen 7 PRO 6850U with Radeon Graphics",
+  "platform": "Linux-6.12.117-1-MANJARO-x86_64-with-glibc2.44",
+  "go": "go version go1.27.4 linux/amd64",
+  "bgzip": "bgzip (htslib) 1.23-7-g5d03b0ba",
+  "htslib_library": "1.22.1-15-gf4165e9a-dirty",
+  "python": "3.14.10",
+  "go_dependencies": [
+    "\tpath\tgithub.com/shenwei356/bgzip/bench/driver",
+    "\tmod\tgithub.com/shenwei356/bgzip/bench\t(devel)\t",
+    "\tdep\tgithub.com/biogo/hts\tv1.4.5\th1:mhVCpZaTYlAhBjMaAATGWBnauioBtmvOb0ApLdU4/+0=",
+    "\tdep\tgithub.com/klauspost/compress\tv1.20.5\th1:rJj5VjH4xQxbnLphg6eqUcDxRFCw1jpMdDY9qXlrwSs=",
+    "\tdep\tgithub.com/shenwei356/bgzip\tv0.0.0",
+    "\t=>\t..\t(devel)\t",
+    "\t",
+    "\tbuild\t-buildmode=exe",
+    "\tbuild\t-compiler=gc",
+    "\tbuild\t-trimpath=true",
+    "\tbuild\tDefaultGODEBUG=cryptocustomrand=1,httpservecontentmaxranges=1,tlssecpmlkem=0,tracebacklabels=0,urlstrictcolons=0,x509sslcertoverrideplatform=0",
+    "\tbuild\tCGO_ENABLED=1",
+    "\tbuild\tGOARCH=amd64",
+    "\tbuild\tGOOS=linux",
+    "\tbuild\tGOAMD64=v1",
+    "\tbuild\tvcs=git",
+    "\tbuild\tvcs.modified=true"
+  ],
+  "source_files_sha256": {
+    "bench/driver/main.go": "03266324f5acaa501872065edb0f97474388f55ecdd1d87fd5e056722a22621b",
+    "bench/go.mod": "d096362b00563604fe876f22095a57ffded87da3aba957f7dfb09a2814bdda7b",
+    "bench/go.sum": "8527b30a325654a4c4d3c512661024c64adc5b95ab9499ce3489ff9784fcfa47",
+    "bench/hts/query.c": "20ce4da5cf064ea2f2556afd98e470d0c7bc0a9fb712b88031367ad67b2908d2",
+    "bench/run.py": "591caec8f9ab3be093b4de61692ee0bdf80b0f400a7ecd8cee4ec4e5d3e50675",
+    "cmd/bgzip-go/main.go": "3db98a51e62065fcb78b7e52beecfd8be905fa1609b97e9af4cf04e68d2b2c86",
+    "cmd/bgzip-go/output.go": "ba6286cd5628a17086ac5a9f7b122357d4372716afdb1287dc4a0a4735163641",
+    "file_input.go": "9257501e7f2dc9d7d442b5bb2b31542cd894720f54cc5b9375a03baeabd1e1ea",
+    "go.mod": "a46a6fb68280f13784ba8f9f1021f7fbd9b145b246b4b15f5660e533ff13cc9e",
+    "go.sum": "89fb5c60f4fa1a4e79aa0f2109c7ac0e169f3f5e6a50b00bd5e4c63f62507f78",
+    "index.go": "a2fe1594735adfac39442788ec80580705648dc46006c5c104a878344e71f67e",
+    "reader.go": "8f886ced2fc825c82d7afbe2182ee10fa3e18e5c2165c6a1948485b79135a625",
+    "writer.go": "475bcb4d222d4d5491b9a1ff503fa7817d72b61efcd1f5a8fa263f547e446db5"
+  },
+  "libdeflate_pc": "1.26",
+  "working_fs": "tmpfs\ntmpfs",
+  "cores_available": 16,
+  "load_start": [
+    0.4306640625,
+    0.48681640625,
+    0.50244140625
+  ],
+  "lexicmap": "417a5cd062e78587cdeece5eaec78419fb67fcd9",
+  "runs": 5,
+  "data": {
+    "refs": {
+      "bytes": 54827021,
+      "sha256": "f0c4b6badd09404e00f0761556861cc2d59e28273ed155749a1b23a1ccf19145"
+    },
+    "fastq": {
+      "bytes": 8770714,
+      "sha256": "b0f8fe5bf4b0164fb8f99e0e0a685ede6cdb50d892826e8e5a528a79305c5a0c"
+    },
+    "binary": {
+      "bytes": 8388608,
+      "sha256": "a40cbed8c242141ce8ab915cfeda1beb68b381d57fc4617b4c84965f464cda7c"
+    },
+    "binary128": {
+      "bytes": 134217728,
+      "sha256": "6083f2343bed318f6ccb28e1223ef329d405b91226e9d2efe850e6b7ae97de77"
+    }
+  },
+  "artifacts": {
+    "bgzip-go": "fcb0bd29dce1556ce33ac289058fb817924c52e2f35db7a8aa7a7551d4f1bc77",
+    "driver": "fa6eba5f1cb2eef3beefa96adddc1e8fa9f6efd3fbd024d34b3ec50260ee5f1f",
+    "query": "29d36e07d365e85e5c47f84eed32de1a5bfeeebc113ba7f4340e15a29f8da102",
+    "bgzip": "03ab72cfea0fba24edb35457cf395c28386c447c1297d749de94dae5f41d00db"
+  },
+  "interop": {
+    "fixture_bytes": 711111,
+    "fixture_sha256": "8d00c3b316cb8866b14f1a2972873a3ae2ab2a990fcc8cfe79ba838e178d0b2a",
+    "writer_reader_pairs_passed": 9,
+    "python_gzip_decode_passed": true,
+    "cross_index_reads_passed": 10,
+    "cross_rebuilds_passed": 2
+  },
+  "load_end": [
+    1.302734375,
+    0.76953125,
+    0.6044921875
+  ],
+  "refs_copy_mib_per_s": [
+    2005.96,
+    1798.88,
+    1714.97,
+    1518.3,
+    1707.69
+  ]
+}
